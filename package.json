@@ -1,0 +1,21 @@
+{
+  "name": "trivial-function-filter",
+  "version": "1.0.0",
+  "description": "Static analysis service to identify and filter trivial utility functions from codebases",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test-analyzer.js"
+  },
+  "keywords": [
+    "static-analysis",
+    "code-analysis",
+    "function-filter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
+
